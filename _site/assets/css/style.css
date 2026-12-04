@@ -227,6 +227,7 @@ body {
 .post-body .figure-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; max-width: 80%; margin: 26px auto; }
 .post-body .figure-grid figure { max-width: none; margin: 0; }
 .post-body .figure-grid figure img { aspect-ratio: 1 / 1; object-fit: cover; }
+.post-body .figure-grid figure.uncropped img { aspect-ratio: auto; object-fit: contain; }
 @media (max-width: 700px) {
   .post-body .figure-grid { max-width: 100%; gap: 12px; }
   .post-body figure.small { max-width: 60%; }

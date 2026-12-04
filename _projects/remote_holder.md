@@ -52,4 +52,4 @@ The part that took the most time was iterations for different widths of the hold
 ## Learnings
 - how to make 2D drawings and that not all parts have to be dimensioned if you use 3D printing. 
 - tolerances on the hooks to perfectly click in the the remote. 
-- using splines (or when not to use splines)
+- using splines (or when not to use splines) in Fusion.

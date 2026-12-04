@@ -3,8 +3,12 @@
   - caption is used for both the alt text and the figcaption
   - size is optional: small | medium | large | full (default: full width)
   - optional alt="..." overrides the alt text if it should differ
+  - optional crop=false shows the whole photo inside a figure-grid instead of a square crop
 {%- endcomment -%}
-<figure{% if include.size %} class="{{ include.size }}"{% endif %}>
+{%- comment -%} include.size returns the parameter count when no size is given, so only accept known sizes {%- endcomment -%}
+{%- capture figure_class -%}{% case include.size %}{% when "small", "medium", "large", "full" %}{{ include.size }}{% endcase %}{% if include.crop == false %} uncropped{% endif %}{%- endcapture -%}
+{%- assign figure_class = figure_class | strip -%}
+<figure{% if figure_class != "" %} class="{{ figure_class }}"{% endif %}>
 	<img src="{{ include.src | relative_url }}" alt="{{ include.alt | default: include.caption | strip_html | escape }}" loading="lazy">
 	{%- if include.caption %}
 	<figcaption>{{ include.caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}</figcaption>
