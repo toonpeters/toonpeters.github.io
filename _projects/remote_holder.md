@@ -31,7 +31,7 @@ The part that took the most time was iterations for different widths of the hold
 
 
 ## Result
-2 sided tape was used to attach it to the wall. I created a version with wings on the side to make it a bit more cool looking. This has no extra functionality. 
+2 sided tape was used to attach it to the wall. I created a version with wings on the side to make it a bit more cool-looking. This has no extra functionality. 
 
 <div class="figure-grid">
 {% include figure.html src="/assets/images/images_remote_holder/IMG_9325.jpg" caption="remote holder result" size="medium" %}
@@ -45,8 +45,11 @@ The part that took the most time was iterations for different widths of the hold
 {% include figure.html src="/assets/images/images_remote_holder/light_remote_assembly_2_close.jpg" caption="Render of light remote holder with mockup of remote" size="large" %}
 {% include figure.html src="/assets/images/images_remote_holder/light_remote_assembly.jpg" caption="Render of exploded view of light remote with holder" size="large" %}
 
+## 2D technical drawing
 
 {% include figure.html src="/assets/images/images_remote_holder/remote_holder_2D-drawing.png" caption="2D Technical Drawing of the light remote holder" size="large" %}
 
 ## Learnings
-- TODO
+- how to make 2D drawings and that not all parts have to be dimensioned if you use 3D printing. 
+- tolerances on the hooks to perfectly click in the the remote. 
+- using splines (or when not to use splines)
