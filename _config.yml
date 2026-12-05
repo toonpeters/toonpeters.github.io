@@ -5,6 +5,7 @@ baseurl: ""
 markdown: kramdown
 timezone: Europe/Brussels
 
+theme: null
 plugins: []
 
 collections:

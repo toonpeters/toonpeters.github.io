@@ -1,0 +1,4 @@
+.bundle/
+vendor/
+.jekyll-cache/
+.jekyll-metadata
