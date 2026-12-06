@@ -1,0 +1,21 @@
+{%- comment -%}
+  Usage: {% include project-list.html items=some_project_list empty="No projects yet." %}
+  Renders the clickable rows used on the home page.
+{%- endcomment -%}
+{%- if include.items.size > 0 -%}
+<div class="project-list">
+  {%- for post in include.items %}
+  <a class="project-row" href="{{ post.url | relative_url }}">
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d, %Y" }}</time>
+    <span class="project-title">{{ post.title | escape }}</span>
+    {%- if post.image %}
+    <img class="project-thumb" src="{{ post.image | relative_url }}" alt="" loading="lazy">
+    {%- else %}
+    <span class="project-thumb" aria-hidden="true"></span>
+    {%- endif %}
+  </a>
+  {%- endfor %}
+</div>
+{%- else -%}
+<p class="empty-note">{{ include.empty | default: "Nothing here yet." }}</p>
+{%- endif -%}

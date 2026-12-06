@@ -11,24 +11,16 @@ description: A personal portfolio of projects.
   </div>
 </section>
 
+{%- assign all_projects = site.projects | where_exp: "p", "p.title" | sort: "date" | reverse -%}
+{%- assign bike_projects = all_projects | where: "category", "bikes" -%}
+{%- assign other_projects = all_projects | where_exp: "p", "p.category != 'bikes'" -%}
+
 <section class="section projects" id="work" aria-labelledby="work-title">
   <div class="section-heading"><h2 id="work-title">Projects</h2></div>
-  {% assign projects = site.projects | sort: "date" | reverse %}
-  {% if projects.size > 0 %}
-    <div class="project-list">
-      {% for post in projects %}
-        <a class="project-row" href="{{ post.url | relative_url }}">
-          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d, %Y" }}</time>
-          <span class="project-title">{{ post.title | escape }}</span>
-          {% if post.image %}
-            <img class="project-thumb" src="{{ post.image | relative_url }}" alt="" loading="lazy">
-          {% else %}
-            <span class="project-thumb" aria-hidden="true"></span>
-          {% endif %}
-        </a>
-      {% endfor %}
-    </div>
-  {% else %}
-    <p class="empty-note">No projects yet.</p>
-  {% endif %}
+  {% include project-list.html items=other_projects empty="No projects yet." %}
+</section>
+
+<section class="section projects" id="bikes" aria-labelledby="bikes-title">
+  <div class="section-heading"><h2 id="bikes-title">Bikes</h2></div>
+  {% include project-list.html items=bike_projects empty="No bikes yet." %}
 </section>

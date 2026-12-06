@@ -13,6 +13,22 @@ This repository is named `toonpeters99.github.io`, so it is set up as an account
 
 GitHub Pages builds the Jekyll files in this repository automatically. The root `index.html` is the entry page.
 
+## Run the site locally
+
+The site is served from a Docker container, so no Ruby or Jekyll needs to be installed on the machine.
+
+```bash
+./serve.sh
+```
+
+Then open `http://localhost:4000/`. Press `ctrl-c` to stop. The first run downloads the `ruby:3.3` image and installs the gems into `vendor/bundle`, which takes a few minutes; later runs start in seconds. Edits to the source files rebuild automatically.
+
+Notes:
+
+- The gem versions are pinned in `Gemfile` by the `github-pages` gem, so the local build matches what GitHub Pages produces.
+- `_config.yml` sets `theme: null` on purpose. Without it the `github-pages` gem applies its default Primer theme, which overrides `assets/css/style.css` and makes the local site look nothing like the published one.
+- `serve.sh` passes `BUNDLE_PATH` as an environment variable rather than using `bundle config`, because the `ruby` image sets `BUNDLE_APP_CONFIG` and would otherwise write the setting inside the container, where it is lost.
+
 ## Personalize the site
 
 - Replace the sample name, introduction, experience, and project entries in `index.html`.
@@ -45,6 +61,6 @@ GitHub Pages builds the Jekyll files in this repository automatically. The root 
    ```
 
    Wrap several figures in `<div class="figure-grid">…</div>` to show them side by side.
-4. Preview locally with `jekyll serve`. If a page doesn't update, check the terminal for build errors: when the build fails, the old version of the site keeps being served. GitHub Pages fails the same way after a push.
+4. Preview locally with `./serve.sh` (see "Run the site locally"). If a page doesn't update, check the terminal for build errors: when the build fails, the old version of the site keeps being served. GitHub Pages fails the same way after a push.
 
 The first article is based on the visible slide content in the linked Google Slides presentation and is published from `_projects/earplug-insert-holder.md`.
