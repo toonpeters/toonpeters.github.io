@@ -224,9 +224,13 @@ body {
 .post-body figure.large { max-width: 80%; margin-left: auto; margin-right: auto; }
 .post-body figure.full { max-width: 100%; }
 /* Photo grid: wrap figures in <div class="figure-grid"> for a 2-column layout */
-.post-body .figure-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; max-width: 80%; margin: 26px auto; }
+.post-body .figure-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; grid-auto-flow: dense; max-width: 80%; margin: 26px auto; }
 .post-body .figure-grid figure { max-width: none; margin: 0; }
 .post-body .figure-grid figure img { aspect-ratio: 1 / 1; object-fit: cover; }
+/* <div class="figure-grid portrait">: 3:4 tiles so full portrait photos are shown */
+.post-body .figure-grid.portrait figure img { aspect-ratio: 3 / 4; }
+.post-body .figure-grid figure.wide { grid-column: 1 / -1; }
+.post-body .figure-grid figure.wide img { aspect-ratio: auto; object-fit: contain; }
 .post-body .figure-grid figure.uncropped img { aspect-ratio: auto; object-fit: contain; }
 @media (max-width: 700px) {
   .post-body .figure-grid { max-width: 100%; gap: 12px; }

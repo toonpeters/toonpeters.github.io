@@ -3,11 +3,9 @@ layout: post
 title: "Other 3D printing projects"
 date: 2025-03-05
 description: "Overview of smaller 3D printing projects"
-image: /assets/images/images_other_projects/IMG_8465.jpg
-image_alt: "Yellow 3D printed clamp holding a fan pole on a wooden cart"
+image: /assets/images/images_other_projects/other_projects_overview.jpg
+image_alt: "Collage of the fan pole clamp and the crown race setting tool"
 ---
-
-TODO: add a main image that is a set of all subpropjects
 
 Here are a few of my other 3D printing projects, collected on one page to keep the site from overflowing. They are mostly small prints for household tools, and often holders, which I like to experiment with.
 

@@ -16,7 +16,7 @@ still in progess. I rode all the way to The Nederlands for this bike. I had been
 the goal of this bike is to convert it to hydraulic disc brakes and build my own wheels. 
 
 
-<div class="figure-grid">
+<div class="figure-grid portrait">
 {% include figure.html src="/assets/images/images_bikes/IMG_9251.jpg" caption="Stripped frame clamped in the stand." %}
 {% include figure.html src="/assets/images/images_bikes/IMG_9535.jpg" caption="Carrying the bare frame." %}
 {% include figure.html src="/assets/images/images_bikes/IMG_9481.jpg" caption="The frame after stripping." %}
@@ -24,6 +24,6 @@ the goal of this bike is to convert it to hydraulic disc brakes and build my own
 {% include figure.html src="/assets/images/images_bikes/IMG_9722.jpg" caption="Frame hung up in the workshop." %}
 {% include figure.html src="/assets/images/images_bikes/IMG_9729.jpg" caption="Frame on the stand during the rebuild." %}
 {% include figure.html src="/assets/images/images_bikes/IMG_9731.jpg" caption="Reassembly in progress." %}
-{% include figure.html src="/assets/images/images_bikes/IMG_9244.jpg" caption="Hanging in the workshop." %}
+{% include figure.html src="/assets/images/images_bikes/IMG_9244.jpg" caption="Hanging in the workshop." wide=true %}
 </div> 
 
