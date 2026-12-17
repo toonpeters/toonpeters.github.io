@@ -3,6 +3,7 @@ layout: post
 title: "Specialized Hardrock"
 date: 2026-02-21
 category: bikes
+order: 4
 description: "Specialized Hardrock"
 image: /assets/images/images_bikes/IMG_7457.jpg
 image_alt: "Specialized Hardrock Comp FS restomod"

@@ -12,7 +12,7 @@ description: A personal portfolio of projects.
 </section>
 
 {%- assign all_projects = site.projects | where_exp: "p", "p.title" | sort: "date" | reverse -%}
-{%- assign bike_projects = all_projects | where: "category", "bikes" -%}
+{%- assign bike_projects = all_projects | where: "category", "bikes" | sort: "order", "last" -%}
 {%- assign other_projects = all_projects | where_exp: "p", "p.category != 'bikes'" -%}
 
 <section class="section projects" id="work" aria-labelledby="work-title">

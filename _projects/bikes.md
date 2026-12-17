@@ -1,28 +1,29 @@
 ---
 layout: post
 category: bikes
-title: "Other bikes"
-date: 2024-04-25
+order: 5
+title: "Other bike projects"
+date: 2025-04-25
 description: "Overview of bikes I built"
 image: /assets/images/images_bikes/bikes_overview.jpg
-image_alt: "Collage of the eight bikes in this post"
+image_alt: "Overview of other bike projects"
 ---
 
-Here are a few of my bikes that I have built in my free time. I like the process of completely dissassembling the bike, cleaning it, restoring or buying new parts and building the bikes up again. Mostly the bikes I buy 2nd hand and do a full rebuild. I like working on old 26 inches mountainbikes
+Here are a few of my bikes that I have built in my free time. I like the process of completely dissassembling the bike, cleaning, restoring or buying new parts and building the bikes up again. Mostly the bikes I buy 2nd hand and do a full rebuild. I like working on old 26 inches mountainbikes
 
 
 ## Tracker Lesno restomod
-A very simple bike. Most of the bikes I buy are initially for me and then I realize that there is a component that I dont want or the bike is too small. Believe it or not, finding a 26inches mountainbike with a very large frame ( I am 195cm) is difficult. Interesting was the fork sizes. it is a 1" threaded fork with a bolt on stem instead of putting the stem in. Using the friction shifter is very easy to use and install + there is no maintenance on it. I used bar end expanders to make the handlebars wider. 
-This is Tracker Lesno 7s acera with friction shifter. 
+A very simple Tracker Lesno. Most of the bikes I buy are initially for me, but then I realize that there is a component that I don't want or the bike is too small. Believe it or not, finding a 26 inches mountainbike with a XL frame (I am 195cm) is difficult. 
+
+{% include figure.html src="/assets/images/images_bikes/CB7DC2EB-DC8E-4171-B3A6-22FA371C1314.jpg" caption="Three-quarter view of the build." size="medium" %}
+
+This bike came with an interesting fork. it is a 1" threaded fork with a bolt-on stem instead of putting the stem in the fork.I used bar-end expanders to make the handlebars wider and a friction shifter combined with a 7s Shimano Acera derailleur. Avid brake levers and Schalbe Billy Bonkers tires were used.  
 
 <div class="figure-grid portrait">
-{% include figure.html src="/assets/images/images_bikes/IMG_6742.jpg" caption="The finished bike on the cobbles." %}
-{% include figure.html src="/assets/images/images_bikes/IMG_6435.jpg" caption="Side view against a concrete wall." %}
-{% include figure.html src="/assets/images/images_bikes/CB7DC2EB-DC8E-4171-B3A6-22FA371C1314.jpg" caption="Three-quarter view of the build." %}
-{% include figure.html src="/assets/images/images_bikes/IMG_6727.jpg" caption="Parked with the frame bag fitted." %}
-{% include figure.html src="/assets/images/images_bikes/IMG_6729.jpg" caption="Drive side and rear triangle." %}
-{% include figure.html src="/assets/images/images_bikes/IMG_6734.jpg" caption="The bike on the cobbles." %}
-{% include figure.html src="/assets/images/images_bikes/IMG_6738.jpg" caption="Handlebar and brake lever detail." %}
+{% include figure.html src="/assets/images/images_bikes/IMG_6742.jpg" caption="Front shot of the finished bike with the interesting fork" %}
+{% include figure.html src="/assets/images/images_bikes/IMG_6435.jpg" caption="Side shot of the Tracker Lesno" %}
+{% include figure.html src="/assets/images/images_bikes/IMG_6729.jpg" caption="Rear end of the bike" %}
+{% include figure.html src="/assets/images/images_bikes/IMG_6738.jpg" caption="Close up of the handlebar and friction shifter on the left" %}
 </div>
 
 ## Scott Atlanta drop bar conversion

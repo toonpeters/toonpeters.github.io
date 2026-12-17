@@ -3,6 +3,7 @@ layout: post
 title: "Trek 950 disc brake conversion"
 date: 2026-10-01
 category: bikes
+order: 1
 description: "Trek 950 disc brake conversion"
 image: /assets/images/images_bikes/IMG_9251.jpg
 image_alt: "Stripped frame clamped in the stand."

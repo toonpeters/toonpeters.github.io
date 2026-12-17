@@ -3,6 +3,7 @@ layout: post
 title: "Raleigh Team edition mountainbike"
 date: 2026-03-03
 category: bikes
+order: 2
 description: "Raleigh Team edition"
 image: /assets/images/images_bikes/IMG_7845.jpg
 image_alt: "The finished bike against a brick wall."
