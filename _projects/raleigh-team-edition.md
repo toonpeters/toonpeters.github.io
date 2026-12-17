@@ -28,6 +28,7 @@ First step was taking the whole bike apart. The seat post and bottom bracket wer
 The parts came off a newer secondhand mountainbike with a 9s Deore/XT groupset. I really like somewhat deeper Vualta Airline 1 rims. The tyres, pedals, saddle, handlebars and the wear parts of the groupset are new. 
 
 <div class="figure-grid portrait">
+{% include figure.html src="/assets/images/images_bikes/IMG_7424.jpg" caption="Donor bike with the 9s Deore/XT groupset" %}
 {% include figure.html src="/assets/images/images_bikes/IMG_7846.jpg" caption="rear side" %}
 {% include figure.html src="/assets/images/images_bikes/IMG_7848.jpg" caption="Close up of front side" %}
 {% include figure.html src="/assets/images/images_bikes/IMG_7857.jpg" caption="Close up of rear side" %}

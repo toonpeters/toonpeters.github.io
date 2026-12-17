@@ -6,6 +6,7 @@ category: bikes
 description: "Silver alu mountainbike"
 image: /assets/images/images_bikes/IMG_9663.jpg
 image_alt: "The finished bike in front of the garage door."
+image_position: "center 68%"
 ---
 Classic restomod. See other post to learn more about the shifting cable guide. This was a classic rebuild of an old bike. Nice start working with more wider range cassettes. 
 

@@ -9,7 +9,7 @@
     <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d, %Y" }}</time>
     <span class="project-title">{{ post.title | escape }}</span>
     {%- if post.image %}
-    <img class="project-thumb" src="{{ post.image | relative_url }}" alt="" loading="lazy">
+    <img class="project-thumb" src="{{ post.image | relative_url }}" alt=""{% if post.image_position %} style="object-position: {{ post.image_position }}"{% endif %} loading="lazy">
     {%- else %}
     <span class="project-thumb" aria-hidden="true"></span>
     {%- endif %}
