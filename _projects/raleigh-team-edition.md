@@ -1,12 +1,12 @@
 ---
 layout: post
-title: "Raleigh Team edition mountainbike"
+title: "Raleigh Team Edition mountainbike"
 date: 2026-03-03
 category: bikes
 order: 2
 description: "Raleigh Team edition"
-image: /assets/images/images_bikes/IMG_7845.jpg
-image_alt: "The finished bike against a brick wall."
+image: /assets/images/images_bikes/IMG_7915.jpg
+image_alt: "Raleigh Team Edition"
 ---
 
 I wanted a new bike for myself, an old steel, large enough frame with 26 inch wheels and thin tubing. The old Raleigh Team Edition was a good deal. 
